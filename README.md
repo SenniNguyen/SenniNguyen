@@ -6,9 +6,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stack.svg"><img src="profile/cards/light/stack.svg" width="100%" alt="Skills and tools. Rust, JavaScript, Node.js, C#, C++, Python, HTML, CSS, Backend, Frontend"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stats.svg"><img src="profile/cards/light/stats.svg" width="49%" alt="Commits 66, PRs 0, Issues 0, Stars 4, Repos 6. Activity • 12 months   /   Stars &amp; repos • snapshot"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/languages.svg"><img src="profile/cards/light/languages.svg" width="49%" alt="Code bytes • public originals. JavaScript 100.0%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/stats.svg"><img src="profile/cards/light/stats.svg" width="49%" alt="Commits 64, PRs 0, Issues 0, Stars 4, Repos 6. Activity • 12 months   /   Stars &amp; repos • snapshot"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/languages.svg"><img src="profile/cards/light/languages.svg" width="49%" alt="Code bytes • public originals. JavaScript 97.9%, HTML 2.1%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/streak.svg"><img src="profile/cards/light/streak.svg" width="100%" alt="2025-12-23 — 2026-12-22. 69 contributions. Current streak 1 days. Longest streak 7 days, Aug 24 – Aug 30."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/streak.svg"><img src="profile/cards/light/streak.svg" width="100%" alt="2025-12-23 — 2026-12-22. 70 contributions. Current streak 1 days. Longest streak 7 days, Aug 24 – Aug 30."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/projects.svg"><img src="profile/cards/light/projects.svg" width="100%" alt="06 FEATURED MISSIONS Things I've built."></picture></p>
 
