@@ -1,0 +1,201 @@
+{
+  "username": "SenniNguyen",
+  "identity": {
+    "name": "SENNI",
+    "eyebrow": "SN STUDIO  /  THÀNH TRUNG",
+    "role": "Software Developer & Founder of SN Studio",
+    "focus": "Rust • Game Development • Performance",
+    "tagline": "Always training. Always building.",
+    "portrait": {
+      "mode": "pixel",
+      "file": "senni-pixel.png",
+      "crop": null,
+      "removeBackground": false
+    },
+    "logo": "sn-logo.png",
+    "realName": "Thành Trung"
+  },
+  "order": [
+    "header",
+    "bio",
+    "about",
+    "stack",
+    "metrics",
+    "streak",
+    "projects",
+    "links",
+    "payments",
+    "footer"
+  ],
+  "headings": {
+    "about": ["01", "ORIGIN STORY", "$ git log --graph --oneline"],
+    "stack": ["02", "SKILL ARSENAL", "Technologies & Tools"],
+    "stats": ["03", "POWER STATISTICS", "GitHub Activity"],
+    "languages": ["04", "ENERGY DISTRIBUTION", "Most Used Languages"],
+    "streak": ["05", "TRAINING HISTORY", "Consistency builds strength."],
+    "projects": ["06", "FEATURED MISSIONS", "Things I've built."],
+    "links": ["07", "CONNECTIONS", ""]
+  },
+  "story": [
+    ["2026-12-22", "Ship SNLauncher 1.7.9 beta for Windows x64."],
+    ["2026-12-19", "Open the SNLauncher release repository."],
+    ["2026-05-30", "Start the All-in-One Discord bot repository."],
+    ["2025-08-25", "Join GitHub as SenniNguyen."]
+  ],
+  "skills": [
+    "Rust",
+    "JavaScript",
+    "Node.js",
+    "C#",
+    "C++",
+    "Python",
+    "HTML",
+    "CSS",
+    "Backend",
+    "Frontend"
+  ],
+  "projects": [
+    {
+      "name": "SNLaucher-Releases",
+      "icon": "rocket",
+      "description": "SNLauncher for Minecraft Java Edition, with an experimental SNClient mode.",
+      "tags": ["Windows x64", "Minecraft", "SNClient"]
+    },
+    {
+      "name": "All-in-One-Bot-Discord",
+      "icon": "bot",
+      "description": "A Discord bot for moderation, support tickets and server leveling.",
+      "tags": ["Node.js", "discord.js"]
+    }
+  ],
+  "links": {
+    "GitHub": "https://github.com/SenniNguyen",
+    "Discord": "https://discord.com/users/1465009085165600942",
+    "TikTok": "https://www.tiktok.com/@_thanh.trunq",
+    "Facebook": "https://www.facebook.com/nguyen.trung.37651",
+    "Instagram": "",
+    "LinkedIn": "",
+    "Email": ""
+  },
+  "footer": [
+    "$ git push origin main",
+    "Everything up-to-date.",
+    "BEYOND THE LIMITS.",
+    "SenniNguyen / SN Studio"
+  ],
+  "labels": {
+    "stats": ["Commits", "PRs", "Issues", "Stars", "Repos"],
+    "scope": "Activity • 12 months   /   Stars & repos • snapshot",
+    "languages": "Code bytes • public originals",
+    "other": "Other",
+    "empty": "No language data",
+    "streak": ["Total Contributions", "Current Streak", "Longest Streak"],
+    "legend": ["Less", "More"],
+    "head": "(HEAD -> main)"
+  },
+  "motion": {
+    "enabled": true,
+    "seconds": 12,
+    "stagger": 0.19,
+    "seed": 1926,
+    "particles": 84
+  },
+  "themes": {
+    "dark": {
+      "bg": "#090610",
+      "card": "#100B1B",
+      "surface": "#181027",
+      "border": "#302044",
+      "text": "#FAF8FF",
+      "muted": "#B6A8CC",
+      "primary": "#A855F7",
+      "bright": "#C084FC",
+      "deep": "#7C3AED",
+      "violet": "#9333EA",
+      "silver": "#F5F3FF",
+      "white": "#FFFFFF",
+      "grid": ["#21152F", "#3B1764", "#6526A8", "#9333EA", "#C084FC", "#F3E8FF"],
+      "languages": ["#AB72FF", "#ECE1FF", "#6943CE", "#ECACFF", "#9F9DFB", "#624568"],
+      "sky": ["#100A20", "#30135B", "#9A4BF3"],
+      "moon": ["#EAD9FF", "#BF86FF"],
+      "ridges": ["#6127AD", "#3B1B6A", "#1D0F36", "#0D081A"],
+      "portrait": [
+        "#090614",
+        "#141027",
+        "#221738",
+        "#342055",
+        "#543087",
+        "#8542D8",
+        "#965AC9",
+        "#C288BC",
+        "#E6B4C6",
+        "#FFDBE5",
+        "#FFFFFF"
+      ]
+    },
+    "light": {
+      "bg": "#FCFAFF",
+      "card": "#F8F5FF",
+      "surface": "#FFFFFF",
+      "border": "#E5D8F7",
+      "text": "#201331",
+      "muted": "#67547D",
+      "primary": "#7E22CE",
+      "bright": "#9333EA",
+      "deep": "#581C87",
+      "violet": "#7C3AED",
+      "silver": "#FFFFFF",
+      "white": "#FFFFFF",
+      "grid": ["#EEE7F8", "#E3D1FA", "#C7A2F4", "#A855F7", "#7E22CE", "#581C87"],
+      "languages": ["#813AD1", "#C5A0FF", "#431578", "#E380FA", "#6860CB", "#ABA1BA"],
+      "sky": ["#E6DAFF", "#CAB0FF", "#FBF6FF"],
+      "moon": ["#FFFFFF", "#F7EDFF"],
+      "ridges": ["#C79AFA", "#B78EEB", "#8D68CC", "#7554AE"],
+      "portrait": [
+        "#110923",
+        "#1E1334",
+        "#2C1C46",
+        "#422660",
+        "#6232A3",
+        "#7C3AED",
+        "#9351BB",
+        "#C686B8",
+        "#E9B2C8",
+        "#FFD8DE",
+        "#FFFFFF"
+      ]
+    }
+  },
+  "warrior": {
+    "ink": "#0B071A",
+    "black": "#161029",
+    "shade": "#271748",
+    "mid": "#492082",
+    "violet": "#7739DB",
+    "lilac": "#B478FF",
+    "ice": "#E3D6FF",
+    "white": "#FFFFFF",
+    "skin": "#FFC6B7",
+    "sun": "#FFE8D9",
+    "rose": "#DC8597",
+    "shadow": "#944E7C",
+    "metal": "#453C68",
+    "steel": "#877DA9"
+  },
+  "bio": {
+    "title": "BEHIND THE CODE",
+    "signature": "A little code. A lot of memories.",
+    "lines": [
+      "I’m Thành Trung, founder of SN Studio and co-founder of TxH Store.",
+      "In mid-2024, I found a community through Free Fire. I learned to build",
+      "game tools, made friends and started mentoring other developers."
+    ]
+  },
+  "payments": {
+    "label": "Bank transfers",
+    "banks": ["MB Bank", "Techcombank"],
+    "contact": "Discord",
+    "handle": "_thanh.trunq",
+    "action": "Ask for details"
+  }
+}

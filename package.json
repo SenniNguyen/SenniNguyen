@@ -1,0 +1,26 @@
+{
+  "name": "purple-ascension",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "build": "npm run fetch && npm run render && npm run validate",
+    "preview": "node profile/preview.mjs",
+    "test": "node --test profile/test.mjs",
+    "screenshots": "node profile/screenshots.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

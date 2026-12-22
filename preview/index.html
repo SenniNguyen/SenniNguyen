@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <base href="/" />
+  <title>SenniNguyen · Profile preview</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #0d1117;
+      color: #faf8ff;
+      font:
+        14px system-ui,
+        sans-serif;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      padding: 16px;
+      background: #151020;
+      border-bottom: 1px solid #302044;
+    }
+    strong {
+      letter-spacing: 1px;
+    }
+    nav {
+      display: flex;
+      gap: 4px;
+    }
+    button {
+      border: 0;
+      background: #271c38;
+      color: #ddcaee;
+      padding: 9px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font: inherit;
+    }
+    button[aria-pressed='true'] {
+      background: #d3b2ff;
+      color: #150623;
+    }
+    main {
+      display: flex;
+      align-items: flex-start;
+    }
+    section {
+      width: 100%;
+      min-width: 0;
+    }
+    article {
+      max-width: 896px;
+      margin: auto;
+      padding: 24px 16px;
+      font: 16px/1.5 system-ui;
+    }
+    .light {
+      background: white;
+    }
+    .dark {
+      background: #0d1117;
+    }
+    .mobile article {
+      max-width: 390px;
+    }
+    p {
+      margin: 0 0 16px;
+    }
+    img {
+      max-width: 100%;
+      vertical-align: middle;
+    }
+    @media (max-width: 640px) {
+      header {
+        gap: 10px;
+      }
+      strong {
+        width: 100%;
+        text-align: center;
+      }
+      button {
+        padding: 8px;
+      }
+    }
+  </style>
+  <header>
+    <strong>SN STUDIO</strong>
+    <nav aria-label="Theme">
+      <button>Dark</button><button>Light</button><button>Side by side</button>
+    </nav>
+    <nav aria-label="Width"><button>Desktop</button><button>Mobile</button></nav>
+    <label><input type="checkbox" /> Reduced motion</label>
+  </header>
+  <template><!--profile--></template>
+  <main></main>
+  <script>
+    const main = document.querySelector('main'),
+      reduced = document.querySelector('input')
+    const [theme, width] = document.querySelectorAll('nav')
+    function render() {
+      main.replaceChildren()
+      const mode = theme.dataset.selected
+      main.classList.toggle('mobile', width.dataset.selected === 'Mobile')
+      for (const value of mode === 'Side by side' ? ['Dark', 'Light'] : [mode]) {
+        const section = document.createElement('section'),
+          article = document.createElement('article')
+        section.className = value.toLowerCase()
+        article.append(document.querySelector('template').content.cloneNode(true))
+        for (const picture of article.querySelectorAll('picture')) {
+          const img = picture.querySelector('img'),
+            source = picture.querySelector('source')
+          const url = value === 'Dark' ? source.srcset : img.getAttribute('src')
+          source.remove()
+          img.src = url + (reduced.checked ? '?still' : '')
+        }
+        section.append(article)
+        main.append(section)
+      }
+    }
+    for (const nav of [theme, width]) {
+      for (const button of nav.children)
+        button.onclick = () => {
+          nav.dataset.selected = button.textContent
+          for (const item of nav.children) item.setAttribute('aria-pressed', String(item === button))
+          render()
+        }
+      nav.firstElementChild.click()
+    }
+    reduced.checked = matchMedia('(prefers-reduced-motion: reduce)').matches
+    reduced.onchange = render
+    render()
+  </script>
+</html>
